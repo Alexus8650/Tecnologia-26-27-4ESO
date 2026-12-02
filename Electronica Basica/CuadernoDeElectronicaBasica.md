@@ -61,6 +61,9 @@ Las resistencias variables son las que pueden cambiar su valor de ohmios. En est
 Los potenciómetros 
 
 
+## LDR
+
+
 # Condensadores
 
 
@@ -68,7 +71,13 @@ Los potenciómetros
 R=(V<sub>fuente</sub>-V<sub>led</sub>)/I</sub>
 
 
+# Leds
 
+
+# Transistores
+
+
+# Relés
 
 
 
