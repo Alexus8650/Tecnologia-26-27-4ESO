@@ -7,6 +7,24 @@
 # Resistencia fija
 
 
+## ¿Para qué sirve?
+
+
+## Funcionamiento interno
+
+
+## Símbolo eléctrico
+
+
+## Imagen real
+
+
+## Algunas aplicaciones de uso
+
+
+## Variedades
+
+
 ### ¿Para qué sirve?
 Una resistencia fija es un componente electrónico que sirve para disminuir la potencia de un circuito, normalmente usado de protección, pero también utilizado de divisor de voltaje.
 
@@ -57,6 +75,24 @@ Las resistencias variables son las que pueden cambiar su valor de ohmios. En est
 - Resistencia de temperatura
 
 
+## ¿Para qué sirve?
+
+
+## Funcionamiento interno
+
+
+## Símbolo eléctrico
+
+
+## Imagen real
+
+
+## Algunas aplicaciones de uso
+
+
+## Variedades
+
+
 ## Potenciómetro
 Los potenciómetros 
 
@@ -67,17 +103,107 @@ Los potenciómetros
 # Condensadores
 
 
+## ¿Para qué sirve?
+
+
+## Funcionamiento interno
+
+
+## Símbolo eléctrico
+
+
+## Imagen real
+
+
+## Algunas aplicaciones de uso
+
+
+## Variedades
+
+
 # Diodos
 R=(V<sub>fuente</sub>-V<sub>led</sub>)/I</sub>
+
+
+## ¿Para qué sirve?
+
+
+## Funcionamiento interno
+
+
+## Símbolo eléctrico
+
+
+## Imagen real
+
+
+## Algunas aplicaciones de uso
+
+
+## Variedades
 
 
 # Leds
 
 
+## ¿Para qué sirve?
+
+
+## Funcionamiento interno
+
+
+## Símbolo eléctrico
+
+
+## Imagen real
+
+
+## Algunas aplicaciones de uso
+
+
+## Variedades
+
+
 # Transistores
 
 
+## ¿Para qué sirve?
+
+
+## Funcionamiento interno
+
+
+## Símbolo eléctrico
+
+
+## Imagen real
+
+
+## Algunas aplicaciones de uso
+
+
+## Variedades
+
+
 # Relés
+
+
+## ¿Para qué sirve?
+
+
+## Funcionamiento interno
+
+
+## Símbolo eléctrico
+
+
+## Imagen real
+
+
+## Algunas aplicaciones de uso
+
+
+## Variedades
 
 
 
