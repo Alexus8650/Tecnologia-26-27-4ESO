@@ -156,6 +156,10 @@ Alejandro Reyes-Dominio Público
 </p> 
 
 
+### NTC
+Los NTC son una resistencia variable a la temperatura, la cual a más temperatura menos resistencia.
+
+
 ## Símbolo eléctrico
 
 
@@ -181,6 +185,16 @@ Alejandro Reyes-Dominio Público
 </p>
 
 
+### NTC
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/f1a2eade2661f3738ffcb2a8ccd866fa86b111c4/Electronica%20Basica/Imagenes/NTC.png" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
+
+
 ## Imagen real
 
 
@@ -195,6 +209,9 @@ Alejandro Reyes-Dominio Público
 </p>
 
 ### LDR
+
+
+### NTC
 
 
 ## Algunas aplicaciones de uso
@@ -212,6 +229,13 @@ El LDR se puede aplicar como detectores de luz. Entonces se pueden poner para:
 - Encender el alumbrado público.
 - Ajustar el brillo de las pantallas.
 - Cambiar a modo visión nocturna de una cámara.
+
+
+### NTC
+Se puden usar en:
+- Aires acondicionados
+- Neveras y congeladores
+- Calefacciones
 
 
 ## Variedades
