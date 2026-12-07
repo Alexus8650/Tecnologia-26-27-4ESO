@@ -137,6 +137,15 @@ Alejandro Reyes-Dominio Público
 
 
 ## Imagen real
+### Potenciómetro
+El potenciómetro que usamos en clase tiene la patilla del centro hacia el otro lado, la que está solo. Pero tiene el mismo funcionamineto.
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/728c432aa6fb65c45cc20842d72b5efb497a898c/Electronica%20Basica/Imagenes/Pot.jpg" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 
 
 ## Algunas aplicaciones de uso
