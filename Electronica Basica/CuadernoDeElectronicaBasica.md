@@ -121,6 +121,8 @@ Esta resistencia cambia su valor en base a la posición de una de sus patillas. 
 Alejandro Reyes-Dominio Público
 </p>
 
+La cantidad de ohmios que tiene un potenciómetro se mide en la cantidad máxima en la que puede estar. En mi caso, viendo la imagen anterior, podemos ver que tiene un valor de 2K2, o 2000 + 200 ohmios, 2200 ohmios
+
 
 ## Símbolo eléctrico
 
@@ -151,16 +153,19 @@ Alejandro Reyes-Dominio Público
 ## Algunas aplicaciones de uso
 
 
+### Potenciómetro
+Se utiliza sobre todo en control de cosas.
+- Tiempo en el microhondas
+- Volúmen
+- Control de temperatura
+
+
 ## Variedades
-
-
-## Potenciómetro
-Los potenciómetros 
-
-
-https://commons.wikimedia.org/w/index.php?title=User:ManuWasabi&action=edit&redlink=1
-
-## LDR
+Existen 4 grandes tipos:
+- Rotatorio: El que he explicado.
+- Deslizante: Aumenta conforme se desliza hacia arriba o abajo de una línea el tope.
+- Digital: Cambia el valor mediante señales eléctricas.
+- Multivuelta: Como el que he explicado pero el material resistor está como un muelle, entonces tienes que dar más vueltas para llegar a su tope.
 
 
 # Condensadores
