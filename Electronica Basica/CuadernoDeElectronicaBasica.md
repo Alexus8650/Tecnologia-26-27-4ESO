@@ -8,29 +8,18 @@
 
 
 ## ¿Para qué sirve?
-
-
-## Funcionamiento interno
-
-
-## Símbolo eléctrico
-
-
-## Imagen real
-
-
-## Algunas aplicaciones de uso
-
-
-## Variedades
-
-
-### ¿Para qué sirve?
 Una resistencia fija es un componente electrónico que sirve para disminuir la potencia de un circuito, normalmente usado de protección, pero también utilizado de divisor de voltaje.
 
 
-### Funcionamiento Interno
+## Funcionamiento interno
+Las resistencias tienen un cilindro de cerámica con una espiral de un semiconductor, como el carbón, rodeándolo. Esta espiral está conectada con las dos entradas de la resistencia, y esto es lo que transforma la energía eléctrica en calor, limitando la potencia del circuito.
 
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/0ed14b79980e47b1be05521775f22154601a0580/Electronica%20Basica/Imagenes/Funcionamiento%20resistencias.jpg" width="700" height="700" />
+</p>
+<p align="center">
+Luis Manuel Méndez-Licencia no definida
+</p>
 
 Para saber los ohmios que tiene una resistencia se le ponen unas bandas de colores al rededor:
 
@@ -68,6 +57,44 @@ A Esto se lo restamos y sumamos a lo que supuestamente tiene (680 Ω) y obtendre
 
 Todo lo que esté entre 646-714 Esterá dentro de la tolerancia. En mi caso me midió el polímetro 669 Ω, está dentro de la tolerancia.
 
+
+
+## Símbolo eléctrico
+El símbolo eléctrico en un circuito es el siguiente. Tenemos dos opciones, una es hacer un rectángulo en blanco con la letra "R" encima o hacer una serie de zig-zag en el cable.
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/1ff6c1a77a0be6cc19aa53b2adf53f3c0d104fd9/Electronica%20Basica/Imagenes/resistencia-electrica.jpg" width="700" height="700" />
+</p>
+<p align="center">
+Wikicommons-Licencia no definida
+</p>
+
+## Imagen real
+Esta fue la resistencia con la que trabajé en clase.
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/1ff6c1a77a0be6cc19aa53b2adf53f3c0d104fd9/Electronica%20Basica/Imagenes/IMG_20261028_100937.jpg" width="700" height="700" />
+</p>
+<p align="center">
+Wikicommons-Licencia no definida
+</p>
+
+
+## Algunas aplicaciones de uso
+
+
+
+## Variedades
+
+
+
+
+
+
+
+
+
+
 # Resistencias variables
 Las resistencias variables son las que pueden cambiar su valor de ohmios. En este cuaderno expondré las siguientes:
 - Potenciómetro
@@ -96,6 +123,8 @@ Las resistencias variables son las que pueden cambiar su valor de ohmios. En est
 ## Potenciómetro
 Los potenciómetros 
 
+
+https://commons.wikimedia.org/w/index.php?title=User:ManuWasabi&action=edit&redlink=1
 
 ## LDR
 
