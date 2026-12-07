@@ -147,7 +147,13 @@ Sumando las dos partes nos da 1,16k + 0,85k = 2,01k ; Esto es un dato no muy ale
 ### LDR
 La LDR es una resistencia sensible a la luz. Normalmente hecha de sulfuro de cadmio. Este material lo que hace es que, al recibir luz, se vuelve más conductor y reduce su resistencia, y si no la recibe o recibe menos pues al contrario. 
 
-
+| LDR en la luz | LDR en la sombra |
+|-----|-----|
+| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/996dabd7933665ec3565bb35a5edf55600594af3/Electronica%20Basica/Imagenes/LDR%20a%20luz.jpg" width="250" height="300" /> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/996dabd7933665ec3565bb35a5edf55600594af3/Electronica%20Basica/Imagenes/LDR%20a%20oscuras.jpg" width="250" height="300" > |
+| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/996dabd7933665ec3565bb35a5edf55600594af3/Electronica%20Basica/Imagenes/LDR%20res%20a%20liz.jpg" width="250" height="300" /> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/996dabd7933665ec3565bb35a5edf55600594af3/Electronica%20Basica/Imagenes/LDR%20res%20a%20oscuras.jpg" width="250" height="300" > |
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p> 
 
 
 ## Símbolo eléctrico
