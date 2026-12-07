@@ -2,7 +2,9 @@
 <p align="center">
 <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/7793bcc3dc7a9eba239744fcfa6d62fde880b242/Electronica%20Basica/Imagenes/cristianis-microchips-4924170.jpg" width="300" height="300" />
 </p>
-
+<p align="center">
+Nanoslavic-Pixabay (Dominio Público)
+</p>
 
 # Resistencia fija
 
@@ -36,10 +38,10 @@ Wikicommons-Licencia no definida
 Esta fue la resistencia con la que trabajé en clase.
 
 <p align="center">
-<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/1ff6c1a77a0be6cc19aa53b2adf53f3c0d104fd9/Electronica%20Basica/Imagenes/IMG_20261028_100937.jpg" width="700" height="700" />
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/3172ba66d0bd58a09d563dd455e50d2d7b2e84e7/Electronica%20Basica/Imagenes/IMG_20261028_100937.jpg" width="250" height="300" />
 </p>
 <p align="center">
-Wikicommons-Licencia no definida
+Alejandro Reyes-Dominio Público
 </p>
 
 
@@ -53,10 +55,6 @@ Las resistencia, con su propiedad de transformar la electricidad en calor, se pu
 ## Variedades
 No todas las resistencias son iguales, convierten más o menos energía en calor, se mide en ohmios. Para saber los ohmios que tiene una resistencia se le ponen unas bandas de colores al rededor de la carcasa aislante:
 
-<p align="center">
-<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/3172ba66d0bd58a09d563dd455e50d2d7b2e84e7/Electronica%20Basica/Imagenes/IMG_20261028_100937.jpg" width="250" height="300" />
-</p>
-
 En mi caso tengo:
 - Azul
 - Gris
@@ -68,7 +66,9 @@ Siguiendo esta tabla de calculo de resistencia puedo calcular los ohmios que tie
 <p align="center">
 <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/6e2057772cd07cf82e37cfe289c469b01aad0bfa/Electronica%20Basica/Imagenes/fresistencais.jpg" width="500" height="800" />
 </p>
-
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 Calculamos que tenemos delante una resistencai con 680 Ω.
 
 __¿Pero tendrá ese valor?__
@@ -78,13 +78,17 @@ Con la última banda de color podemos calcular la tolerancia: La tolerancia es e
 <p align="center">
 <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/5b82e42304b6b83a5f948bbafc6e91b9013b955a/Electronica%20Basica/Imagenes/q.png" width="250" height="300" />
 </p>
-
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 A Esto se lo restamos y sumamos a lo que supuestamente tiene (680 Ω) y obtendremos un rango en el que todo lo que esté entre estos dos números estará dentro del la tolerancia.
 
 <p align="center">
 <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/aefa06920ddc875296906f9bf5e1d19d1a47a069/Electronica%20Basica/Imagenes/Rango.png" width="250" height="300" />
 </p>
-
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 Todo lo que esté entre 646-714 Esterá dentro de la tolerancia. En mi caso me midió el polímetro 669 Ω, está dentro de la tolerancia.
 
 
@@ -107,7 +111,29 @@ Las resistencias variables tienen las mismas propiedades que las fijas a excepci
 ## Funcionamiento interno
 
 
+### Potenciómetro
+Esta resistencia cambia su valor en base a la posición de una de sus patillas. Existen muchos tipos, pero el más común es el siguiente. Este tiene tres patillas, las dos de más afuera pertenecen a la misma pieza una pieza con un material resistor, y la del centro es la que detecta el cambio de ohmios del circuito. Este pin del medio tiene una varilla que se puede girar, entonces esta va tocando el material resistor, conforme la giras más o menos material resistor tendrá que traspasar la electricidad para cerrar el circuito.
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/13a55bf4d39424466caf60ec5087d3cecfdfdefc/Electronica%20Basica/Imagenes/Funcionamiento%20pot.png" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
+
+
 ## Símbolo eléctrico
+
+
+### Potenciómetro
+El potenciómetro, al igual que la resistencia fija, tiene dos maneras de expresarse dibujado en un circuito:
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/13a55bf4d39424466caf60ec5087d3cecfdfdefc/Electronica%20Basica/Imagenes/Potenciometre_simbol.jpg" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 
 
 ## Imagen real
