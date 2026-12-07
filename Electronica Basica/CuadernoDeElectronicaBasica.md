@@ -121,7 +121,23 @@ Esta resistencia cambia su valor en base a la posición de una de sus patillas. 
 Alejandro Reyes-Dominio Público
 </p>
 
-La cantidad de ohmios que tiene un potenciómetro se mide en la cantidad máxima en la que puede estar. En mi caso, viendo la imagen anterior, podemos ver que tiene un valor de 2K2, o 2000 + 200 ohmios, 2200 ohmios
+La cantidad de ohmios que tiene un potenciómetro se mide en la cantidad máxima en la que puede estar. En mi caso, viendo la imagen anterior, podemos ver que tiene un valor de 2K2, o 2000 + 200 ohmios, 2200 ohmios. Si cogemos un polímetro lo podemos medir con las dos patillas que están juntas y nos da 1,94k, se queda más de 200 corto. 
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/6d56cb84f42eedc38eb20a38c8fc773d566f49f4/Electronica%20Basica/Imagenes/Pot%20entero.jpg" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
+
+Viendo esto, ahora lo mejor sería girar la varilla del medio y ver lo que miden las dos partes del potenciómetro.
+
+| Parte izquierda | Parte derecha |
+|-----|-----|
+| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/6d56cb84f42eedc38eb20a38c8fc773d566f49f4/Electronica%20Basica/Imagenes/Pot%20pos%201.jpg" width="250" height="300" /> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/6d56cb84f42eedc38eb20a38c8fc773d566f49f4/Electronica%20Basica/Imagenes/Pot%20pos%2032.jpg" width="250" height="300" > |
+
+
+
 
 
 ## Símbolo eléctrico
