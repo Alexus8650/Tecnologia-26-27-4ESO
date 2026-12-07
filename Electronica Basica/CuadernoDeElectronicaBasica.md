@@ -145,7 +145,7 @@ Sumando las dos partes nos da 1,16k + 0,85k = 2,01k ; Esto es un dato no muy ale
 
 
 ### LDR
-La LDR es una resistencia sensible a la luz. Normalmente hecha de sulfuro de cadmio. Este material lo que hace es que, al recibir luz, se vuelve más conductor y reduce su resistencia, y si no la recibe o recibe menos pues al contrario. 
+La LDR es una resistencia sensible a la luz. Normalmente hecha de sulfuro de cadmio. Este material lo que hace es que, al recibir luz, se vuelve más conductor y reduce su resistencia, y si no la recibe o recibe menos pues al contrario. En la prueba que hicimos, pasamos de tener 1,2k a 11,33k (casi 10 veces más en la sombra que en la luz):
 
 | LDR en la luz | LDR en la sombra |
 |-----|-----|
@@ -170,7 +170,20 @@ Alejandro Reyes-Dominio Público
 </p>
 
 
+### LDR
+Hay varias maneras de representarla, pero la más usada y conocida es esta:
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/e0da4dd106a765ffa54f48e4e0e7f84ff922a6ba/Electronica%20Basica/Imagenes/Simblo%20LDR.png" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
+
+
 ## Imagen real
+
+
 ### Potenciómetro
 El potenciómetro que usamos en clase tiene la patilla del centro hacia el otro lado, la que está solo. Pero tiene el mismo funcionamineto.
 
@@ -180,6 +193,8 @@ El potenciómetro que usamos en clase tiene la patilla del centro hacia el otro 
 <p align="center">
 Alejandro Reyes-Dominio Público
 </p>
+
+### LDR
 
 
 ## Algunas aplicaciones de uso
@@ -192,6 +207,13 @@ Se utiliza sobre todo en control de cosas.
 - Control de temperatura
 
 
+### LDR
+El LDR se puede aplicar como detectores de luz. Entonces se pueden poner para:
+- Encender el alumbrado público.
+- Ajustar el brillo de las pantallas.
+- Cambiar a modo visión nocturna de una cámara.
+
+
 ## Variedades
 
 
@@ -201,6 +223,14 @@ Existen 4 grandes tipos:
 - Deslizante: Aumenta conforme se desliza hacia arriba o abajo de una línea el tope.
 - Digital: Cambia el valor mediante señales eléctricas.
 - Multivuelta: Como el que he explicado pero el material resistor está como un muelle, entonces tienes que dar más vueltas para llegar a su tope.
+
+
+### LDR
+En los LDR puede cambiar el material fotosensible que se use, depende del que se use servirá para medir unas luces u otras:
+- Sulfuro de cadmio (Luz visible).
+- Seleniuro de cadmio (Otras longitudes de onda aparte de la luz visible).
+- Sulfuro de plomo (Radiación infraroja).
+- Seleniuro de plomo (Radiación infraroja).
 
 
 # Condensadores
