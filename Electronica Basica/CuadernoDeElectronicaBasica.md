@@ -135,7 +135,7 @@ Viendo esto, ahora lo mejor sería girar la varilla del medio y ver lo que miden
 | Parte izquierda | Parte derecha |
 |-----|-----|
 | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/6d56cb84f42eedc38eb20a38c8fc773d566f49f4/Electronica%20Basica/Imagenes/Pot%20pos%201.jpg" width="250" height="300" /> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/6d56cb84f42eedc38eb20a38c8fc773d566f49f4/Electronica%20Basica/Imagenes/Pot%20pos%2032.jpg" width="250" height="300" > |
-
+| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/daee63a05c06ce018581ff0a7f64f03530024ea3/Electronica%20Basica/Imagenes/pot%20pos%2012.jpg" width="250" height="300" /> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/daee63a05c06ce018581ff0a7f64f03530024ea3/Electronica%20Basica/Imagenes/pot%20pos%20322.jpg" width="250" height="300" > |
 
 
 
