@@ -114,6 +114,7 @@ Las resistencias variables tienen las mismas propiedades que las fijas a excepci
 ### Potenciómetro
 Esta resistencia cambia su valor en base a la posición de una de sus patillas. Existen muchos tipos, pero el más común es el siguiente. Este tiene tres patillas, las dos de más afuera pertenecen a la misma pieza una pieza con un material resistor, y la del centro es la que detecta el cambio de ohmios del circuito. Este pin del medio tiene una varilla que se puede girar, entonces esta va tocando el material resistor, conforme la giras más o menos material resistor tendrá que traspasar la electricidad para cerrar el circuito.
 
+
 <p align="center">
 <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/13a55bf4d39424466caf60ec5087d3cecfdfdefc/Electronica%20Basica/Imagenes/Funcionamiento%20pot.png" width="250" height="300" />
 </p>
@@ -136,6 +137,15 @@ Viendo esto, ahora lo mejor sería girar la varilla del medio y ver lo que miden
 |-----|-----|
 | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/6d56cb84f42eedc38eb20a38c8fc773d566f49f4/Electronica%20Basica/Imagenes/Pot%20pos%201.jpg" width="250" height="300" /> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/6d56cb84f42eedc38eb20a38c8fc773d566f49f4/Electronica%20Basica/Imagenes/Pot%20pos%2032.jpg" width="250" height="300" > |
 | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/daee63a05c06ce018581ff0a7f64f03530024ea3/Electronica%20Basica/Imagenes/pot%20pos%2012.jpg" width="250" height="300" /> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/daee63a05c06ce018581ff0a7f64f03530024ea3/Electronica%20Basica/Imagenes/pot%20pos%20322.jpg" width="250" height="300" > |
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p> 
+
+Sumando las dos partes nos da 1,16k + 0,85k = 2,01k ; Esto es un dato no muy alejado a la marca que nos dice en fabricante: 2,2k.
+
+
+### LDR
+La LDR es una resistencia sensible a la luz. Normalmente hecha de sulfuro de cadmio. Este material lo que hace es que, al recibir luz, se vuelve más conductor y reduce su resistencia, y si no la recibe o recibe menos pues al contrario. 
 
 
 
@@ -177,6 +187,9 @@ Se utiliza sobre todo en control de cosas.
 
 
 ## Variedades
+
+
+### Potenciómetros
 Existen 4 grandes tipos:
 - Rotatorio: El que he explicado.
 - Deslizante: Aumenta conforme se desliza hacia arriba o abajo de una línea el tope.
