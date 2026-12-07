@@ -8,7 +8,7 @@
 
 
 ## ¿Para qué sirve?
-Una resistencia fija es un componente electrónico que sirve para disminuir la potencia de un circuito, normalmente usado de protección, pero también utilizado de divisor de voltaje.
+Una resistencia fija es un componente electrónico que sirve para disminuir la potencia de un circuito, normalmente usado de protección, pero también utilizado de divisor de voltaje. Este transforma la electricidad que pasa por él en calor.
 
 
 ## Funcionamiento interno
@@ -21,7 +21,37 @@ Las resistencias tienen un cilindro de cerámica con una espiral de un semicondu
 Luis Manuel Méndez-Licencia no definida
 </p>
 
-Para saber los ohmios que tiene una resistencia se le ponen unas bandas de colores al rededor:
+
+## Símbolo eléctrico
+El símbolo eléctrico en un circuito es el siguiente. Tenemos dos opciones, una es hacer un rectángulo en blanco con la letra "R" encima o hacer una serie de zig-zag en el cable.
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/1ff6c1a77a0be6cc19aa53b2adf53f3c0d104fd9/Electronica%20Basica/Imagenes/resistencia-electrica.jpg" width="700" height="700" />
+</p>
+<p align="center">
+Wikicommons-Licencia no definida
+</p>
+
+## Imagen real
+Esta fue la resistencia con la que trabajé en clase.
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/1ff6c1a77a0be6cc19aa53b2adf53f3c0d104fd9/Electronica%20Basica/Imagenes/IMG_20261028_100937.jpg" width="700" height="700" />
+</p>
+<p align="center">
+Wikicommons-Licencia no definida
+</p>
+
+
+## Algunas aplicaciones de uso
+Las resistencia, con su propiedad de transformar la electricidad en calor, se pueden usar en muchas cosas. Casi todo lo que es electrónico y genera calor tiene resistencias. Ejemplos:
+- Tostadora
+- Radiador eléctrico
+- Secador
+
+
+## Variedades
+No todas las resistencias son iguales, convierten más o menos energía en calor, se mide en ohmios. Para saber los ohmios que tiene una resistencia se le ponen unas bandas de colores al rededor de la carcasa aislante:
 
 <p align="center">
 <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/3172ba66d0bd58a09d563dd455e50d2d7b2e84e7/Electronica%20Basica/Imagenes/IMG_20261028_100937.jpg" width="250" height="300" />
@@ -59,51 +89,20 @@ Todo lo que esté entre 646-714 Esterá dentro de la tolerancia. En mi caso me m
 
 
 
-## Símbolo eléctrico
-El símbolo eléctrico en un circuito es el siguiente. Tenemos dos opciones, una es hacer un rectángulo en blanco con la letra "R" encima o hacer una serie de zig-zag en el cable.
-
-<p align="center">
-<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/1ff6c1a77a0be6cc19aa53b2adf53f3c0d104fd9/Electronica%20Basica/Imagenes/resistencia-electrica.jpg" width="700" height="700" />
-</p>
-<p align="center">
-Wikicommons-Licencia no definida
-</p>
-
-## Imagen real
-Esta fue la resistencia con la que trabajé en clase.
-
-<p align="center">
-<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/1ff6c1a77a0be6cc19aa53b2adf53f3c0d104fd9/Electronica%20Basica/Imagenes/IMG_20261028_100937.jpg" width="700" height="700" />
-</p>
-<p align="center">
-Wikicommons-Licencia no definida
-</p>
-
-
-## Algunas aplicaciones de uso
-
-
-
-## Variedades
-
-
-
-
-
-
-
-
 
 
 # Resistencias variables
 Las resistencias variables son las que pueden cambiar su valor de ohmios. En este cuaderno expondré las siguientes:
 - Potenciómetro
 - LDR
-- Resistencia de temperatura
+- NTC
+- PTC
 
 
 ## ¿Para qué sirve?
-
+Las resistencias variables tienen las mismas propiedades que las fijas a excepción de dos cosas:
+- Su valor se ve modificado por algún factor
+- Se utilizan también para conseguir datos del entorno
 
 ## Funcionamiento interno
 
