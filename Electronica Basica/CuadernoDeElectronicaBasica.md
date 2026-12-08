@@ -303,18 +303,34 @@ Sirven para almacenar energía eléctrica, esto hace que cuando deje de circular
 
 
 ## Funcionamiento interno
+Un condensador tiene por dentro enrollados placas conductoras y entre medias una aislante, de forma que no puede pasar la electricidad de una placa a otra. Cuando lo conectas a una corriente, las cargas negativas de una placa pasan por todo el circuito hasta llegar a la otra placa. Cuando le quitas la corriente, las dos placas intentan equilibrar se en cargas y pasa el exceso por el resto del circuito hasta llegar a la otra placa.
 
 
 ## Símbolo eléctrico
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/38eb7e8909b606d69c3148efde714d6ae42aa6a2/Electronica%20Basica/Imagenes/Condensador.png" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 
 
 ## Imagen real
 
 
+
 ## Algunas aplicaciones de uso
+Usados para:
+- Transformar corriente alterna en corriente continua
+- Componente de seguridad/protección del circuito
 
 
 ## Variedades
+Existen muchísimos tipos, de los más comúnes:
+- Condensadores electroñíticos
+- Condensadores variables
+- Supercondensadores
 
 
 # Diodos
@@ -322,6 +338,7 @@ R=(V<sub>fuente</sub>-V<sub>led</sub>)/I</sub>
 
 
 ## ¿Para qué sirve?
+Los 
 
 
 ## Funcionamiento interno
