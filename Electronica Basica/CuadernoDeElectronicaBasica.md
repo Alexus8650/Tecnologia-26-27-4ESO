@@ -458,7 +458,7 @@ Alejandro Reyes-Dominio Público
 ## Imagen real
 
 <p align="center">
-<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/713e25258dc37e46272740abffdf269d7431d5df/Electronica%20Basica/Imagenes/Trans.jpg" width="250" height="300" />
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/713e25258dc37e46272740abffdf269d7431d5df/Electronica%20Basica/Imagenes/Trans.jpg" width="500" height="300" />
 </p>
 <p align="center">
 Alejandro Reyes-Dominio Público
