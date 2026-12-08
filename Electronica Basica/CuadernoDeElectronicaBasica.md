@@ -160,6 +160,11 @@ Alejandro Reyes-Dominio Público
 Los NTC son una resistencia variable a la temperatura, la cual a más temperatura menos resistencia.
 
 
+### PTC
+Son también una resistencia variable a la temperatura, pero funciona al revés de la NTC, a más temperatura más resistencia.
+
+
+
 ## Símbolo eléctrico
 
 
@@ -189,6 +194,16 @@ Alejandro Reyes-Dominio Público
 
 <p align="center">
 <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/f1a2eade2661f3738ffcb2a8ccd866fa86b111c4/Electronica%20Basica/Imagenes/NTC.png" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
+
+
+### PTC
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/a723beb0a7a2dabc81d7348a255575bfdbcb0752/Electronica%20Basica/Imagenes/PTC.png" width="250" height="300" />
 </p>
 <p align="center">
 Alejandro Reyes-Dominio Público
@@ -255,6 +270,14 @@ En los LDR puede cambiar el material fotosensible que se use, depende del que se
 - Seleniuro de cadmio (Otras longitudes de onda aparte de la luz visible).
 - Sulfuro de plomo (Radiación infraroja).
 - Seleniuro de plomo (Radiación infraroja).
+
+
+### NTC
+Los NTC pueden venir de muchas formas, entre ellas:
+- NTC de perla
+- NTC de disco
+- NTC de sonda
+- NTC SMD
 
 
 # Condensadores
