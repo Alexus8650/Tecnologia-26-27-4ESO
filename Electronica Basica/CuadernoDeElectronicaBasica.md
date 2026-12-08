@@ -344,7 +344,6 @@ Existen muchísimos tipos, de los más comúnes:
 
 
 # Diodos
-R=(V<sub>fuente</sub>-V<sub>led</sub>)/I</sub>
 
 
 ## ¿Para qué sirve?
@@ -393,6 +392,8 @@ Los leds son un tipo de diodo, como he dicho antes, pero con la peculiaridad de 
 ## Funcionamiento interno
 Tiene un funcionamiento interno similar, la diferencia es que, en el led, se realiza y amplifica el efecto llamado electroluminiscencia. Este efecto surge cuando pasan los electrones de la corriente por la barrera del. diodo.
 
+Los leds tienen un límite de voltaje al que si traspasan se funden. Este valor cambia dependiendo del color que sea, yo hice una prueba con el rojo. Esta es la fórmula a seguir: 
+
 
 ## Símbolo eléctrico
 
@@ -436,7 +437,13 @@ Los transistores tiene dos funciones claras:
 
 
 ## Funcionamiento interno
+Los transistores tienen tres partes: negativo, positivo, negativo (el más común). Y tres pines a cada parte, la base, que va al medio, al positivo, el colector y el emisor, ambos a negativo. Esto hace que de colector, que a emisor no pueda haber corriente, porque la base positiva está en medio. Sin embargo, si le damos una corriente mínima a la base, pasará hacia el emisor y cargará negativamente la parte positiva, permitiendo el flujo de corriente de colector a emisor.
 
+El problema es que es necesario saber las patillas que tiene un transistor si son la base el emisor o el transistor. Asique los polímetros tienen una herramienta implementada para medirlo. Esta herramienta tiene varias posiciones en la que poner el transistor, se trata de ir poniéndolas hasta que de señal en una, y entonces te dice la base, el emisor y el colector.
+
+| Medición | Polímetro | Transistor |
+|-----|-----|-----|
+| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ddc2275d27dc440abf3c57b14f31d0128711d242/Electronica%20Basica/Imagenes/Med%20pol.jpg"/> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ddc2275d27dc440abf3c57b14f31d0128711d242/Electronica%20Basica/Imagenes/Trans%20pol.jpg"/> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ddc2275d27dc440abf3c57b14f31d0128711d242/Electronica%20Basica/Imagenes/Transistor%20marcado.jpg"/> |
 
 
 ## Símbolo eléctrico
