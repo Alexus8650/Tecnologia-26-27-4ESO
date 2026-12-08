@@ -398,7 +398,7 @@ Los leds tienen un límite de voltaje al que si traspasan se funden. Este valor 
 ## Símbolo eléctrico
 
 <p align="center">
-<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/3824ff11886946e1438be9e6b0f8eb1c8060da28/Electronica%20Basica/Imagenes/LEd.png" width="250" height="300" />
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/3824ff11886946e1438be9e6b0f8eb1c8060da28/Electronica%20Basica/Imagenes/LEd.png" width="500" height="300" />
 </p>
 <p align="center">
 Alejandro Reyes-Dominio Público
