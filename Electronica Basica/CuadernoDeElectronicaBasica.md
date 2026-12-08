@@ -310,7 +310,7 @@ En clase hicimos una práctica para ver el tiempo que mantiene un diodo led rojo
 
 | Montaje | Medidas | Media |
 |-----|-----|-----|
-| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/9a820b952b04d01382a670cae0c27bf9cd0f13fa/Electronica%20Basica/Imagenes/Montaje%20condendasor.jpg" width="250" height="300" /> | [Medida 1](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%201.jpg) [Medida 2](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%202.jpg) [Medida 3](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%203.jpg) [Medida 4](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%204.jpg) [Medida 5](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%205.jpg) [Medida 6](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%206.jpg) | (1.58 + 1.53 + 1.45 + 1.66 + 1.67 + 1.73) / 6 = 1,60333333333 |
+| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/9a820b952b04d01382a670cae0c27bf9cd0f13fa/Electronica%20Basica/Imagenes/Montaje%20condendasor.jpg" width="250" height="300" /> | [Medida 1](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%201.jpg) [Medida 2](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%202.jpg) [Medida 3](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%203.jpg) [Medida 4](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%204.jpg) [Medida 5](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%205.jpg) [Medida 6](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%206.jpg) | (1.58 + 1.53 + 1.45 + 1.66 + 1.67 + 1.73) / 6 = **1,60333333333** |
 <p align="center">
 Alejandro Reyes-Dominio Público
 </p> 
@@ -348,56 +348,105 @@ R=(V<sub>fuente</sub>-V<sub>led</sub>)/I</sub>
 
 
 ## ¿Para qué sirve?
-Los 
+Los diodos sirven para obligar el paso de corriente hacia un lado. Estos componentes permiten el paso de corriente solo hacia una dirección, y si esta dirección cambia, es te componente detiene la circulación de corriente.
 
 
 ## Funcionamiento interno
+Los diodos están divididos en dos, una parte cargada negativamente y otra positivamente. Esto hace que la corriente que quiera ir de la parte positiva a la negativa no pueda circular poruqe se encuentra al cátodo, que es positivo y la corriente se queda ahí. Si quiere circular alrevés se encontrará a el ánodo primero y querrá irse a la parte positiva, entonces salta hacia ella.
 
 
 ## Símbolo eléctrico
 
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/3af21d61a80ca83ba587cd096ba8972e0e437d21/Electronica%20Basica/Imagenes/Diodo.png" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 
 ## Imagen real
 
 
 ## Algunas aplicaciones de uso
+El diodo se usa de:
+- Protección contra cambios de corriente
+- Transformador de corriente alterna a continua
+- Sensor
 
 
 ## Variedades
+Existen muchos tipos de diodos:
+- Zener
+- Láser
+- Schottky
+- Led
+- Rectificador
 
 
 # Leds
 
 
 ## ¿Para qué sirve?
+Los leds son un tipo de diodo, como he dicho antes, pero con la peculiaridad de que emite luz cuando pasa la corriente de ánoido a cátodo.
 
 
 ## Funcionamiento interno
+Tiene un funcionamiento interno similar, la diferencia es que, en el led, se realiza y amplifica el efecto llamado electroluminiscencia. Este efecto surge cuando pasan los electrones de la corriente por la barrera del. diodo.
 
 
 ## Símbolo eléctrico
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/3824ff11886946e1438be9e6b0f8eb1c8060da28/Electronica%20Basica/Imagenes/LEd.png" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 
 
 ## Imagen real
 
 
 ## Algunas aplicaciones de uso
+Se utilizan en todo tipos de cosas:
+- Bobillas
+- Pantallas
+- Faros de coches
+- Semáforos
+- Linternas
 
 
 ## Variedades
+Existen varios tipos:
+- Leds convencionales (Emiten un color).
+- Leds RGB (Emiten más de 16 millones de colores).
+- Led SMD
+- Led de alta potencia
+- Led de infrarojo
+- Led ultravioleta
 
 
 # Transistores
 
 
 ## ¿Para qué sirve?
+Los transistores tiene dos funciones claras:
+- Función de botón.
+- Función de amplificador de señal.
 
 
 ## Funcionamiento interno
 
 
+
 ## Símbolo eléctrico
 
+| PNP | NPN |
+|-----|-----|
+| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/5c18c911e811a4561319f88327e3215fa22c4b97/Electronica%20Basica/Imagenes/TRans%202.png"/> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/5c18c911e811a4561319f88327e3215fa22c4b97/Electronica%20Basica/Imagenes/Trans%201.png"/> |
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 
 ## Imagen real
 
