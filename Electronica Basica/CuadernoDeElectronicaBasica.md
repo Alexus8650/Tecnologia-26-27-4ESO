@@ -466,9 +466,16 @@ Alejandro Reyes-Dominio Público
 
 
 ## Algunas aplicaciones de uso
+Se pueden usar como amplificadores, ya que al dar corriente a la base, pasa por las otras dos una corriente exagerada. Esto se usa en:
+- Móviles
+- Coches
+- Radios
+- Televisores
+- Ordenadores
 
 
 ## Variedades
+Los transistores tienen el módulo NPN (el que he explicado) y el PNP, que tiene la misma finalidad, uso y dan lugar a lo mismo.
 
 
 # Relés
