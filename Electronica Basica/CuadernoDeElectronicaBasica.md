@@ -482,11 +482,19 @@ Los transistores tienen el módulo NPN (el que he explicado) y el PNP, que tiene
 
 
 ## ¿Para qué sirve?
-Un relé sirve
+Un relé sirve de puente de la electrónica a la electricidad. Este componente es capaz de controlar interruptores de la electricidad desde la electrónica.
 
 
 ## Funcionamiento interno
+Un relé tiene la está compuesto por dos partes:
+- Electroimán
+- Conmutadores
 
+Estos conmutadores se cambian de posición con ayuda del electroimán, es electroimán tira la palanquita del conmutador a la otra parte y cambia de pin. Este conmutador tiene una posición natural en la que toca el pin más alejado, y cuando el electroimán tira de el se pone en posición de tensión, pero no puede volver a su posición de relax hasta que el electroimán deje de funcionar.
+
+| Conmutador relajado | Conmutador en tensión |
+|-----|-----|
+| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ca35f0db888216421256138553c0e32da9d7efe2/Electronica%20Basica/Imagenes/Conmutador%20relax.png" /> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ca35f0db888216421256138553c0e32da9d7efe2/Electronica%20Basica/Imagenes/Conmutador%20tensionado.png" /> |
 
 ## Símbolo eléctrico
 
