@@ -306,6 +306,15 @@ Sirven para almacenar energía eléctrica, esto hace que cuando deje de circular
 ## Funcionamiento interno
 Un condensador tiene por dentro enrollados placas conductoras y entre medias una aislante, de forma que no puede pasar la electricidad de una placa a otra. Cuando lo conectas a una corriente, las cargas negativas de una placa pasan por todo el circuito hasta llegar a la otra placa. Cuando le quitas la corriente, las dos placas intentan equilibrar se en cargas y pasa el exceso por el resto del circuito hasta llegar a la otra placa.
 
+En clase hicimos una práctica para ver el tiempo que mantiene un diodo led rojo encendido. Este montaje me permitía cargar el condensador y cuando le dejaba de dar corriente iría apagando el diodo poco a poco. Medí lo que tardaba en apagarse 6 veces e hice la media:
+
+| Montaje | Medidas | Media |
+|-----|-----|-----|
+| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/9a820b952b04d01382a670cae0c27bf9cd0f13fa/Electronica%20Basica/Imagenes/Montaje%20condendasor.jpg" width="250" height="300" /> | [Medida 1](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%201.jpg) [Medida 2](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%202.jpg) [Medida 3](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%203.jpg) [Medida 4](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%204.jpg) [Medida 5](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%205.jpg) [Medida 6](https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/main/Electronica%20Basica/Imagenes/Timer%206.jpg) | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/996dabd7933665ec3565bb35a5edf55600594af3/Electronica%20Basica/Imagenes/LDR%20a%20oscuras.jpg" width="250" height="300" > |
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p> 
+
 
 ## Símbolo eléctrico
 
