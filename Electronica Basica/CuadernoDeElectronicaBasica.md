@@ -482,12 +482,20 @@ Los transistores tienen el módulo NPN (el que he explicado) y el PNP, que tiene
 
 
 ## ¿Para qué sirve?
+Un relé sirve
 
 
 ## Funcionamiento interno
 
 
 ## Símbolo eléctrico
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/713e25258dc37e46272740abffdf269d7431d5df/Electronica%20Basica/Imagenes/Trans.jpg" width="500" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 
 
 ## Imagen real
