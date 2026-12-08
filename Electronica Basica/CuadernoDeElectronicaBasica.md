@@ -494,7 +494,7 @@ Estos conmutadores se cambian de posición con ayuda del electroimán, es electr
 
 | Conmutador relajado | Conmutador en tensión |
 |-----|-----|
-| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ca35f0db888216421256138553c0e32da9d7efe2/Electronica%20Basica/Imagenes/Conmutador%20relax.png" /> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ca35f0db888216421256138553c0e32da9d7efe2/Electronica%20Basica/Imagenes/Conmutador%20tensionado.png" /> |
+| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ca35f0db888216421256138553c0e32da9d7efe2/Electronica%20Basica/Imagenes/Conmutador%20relax.png" width="300" height="800" /> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ca35f0db888216421256138553c0e32da9d7efe2/Electronica%20Basica/Imagenes/Conmutador%20tensionado.png" width="300" height="800" /> |
 
 ## Símbolo eléctrico
 
