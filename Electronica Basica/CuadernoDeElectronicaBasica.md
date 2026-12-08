@@ -504,7 +504,7 @@ Los relés tienen normalmente dos de estos conmutadores.
 En clase hicimos un circuito el cual hace que con una LDR cambie la dirección de un motor, este circuito funciona con un relé y un transistor. La base del transistor, hace un divisor de tensión entre la LDR y una resistencia fija, con eso, amplifica la señal al relé, que con cierta potencia hace funcionar el electroimán y cambia el conmutador haciendo que cambie de sentido el motor.
 
 <p align="center">
-<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/5870f02614e9b5c2c10e65b38d260570e0705a93/Electronica%20Basica/Imagenes/rele.PNG" width="500" height="300" />
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/5870f02614e9b5c2c10e65b38d260570e0705a93/Electronica%20Basica/Imagenes/rele.PNG" width="800" height="400" />
 </p>
 <p align="center">
 Alejandro Reyes-Dominio Público
