@@ -495,6 +495,21 @@ Estos conmutadores se cambian de posición con ayuda del electroimán, es electr
 | Conmutador relajado | Conmutador en tensión |
 |-----|-----|
 | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ca35f0db888216421256138553c0e32da9d7efe2/Electronica%20Basica/Imagenes/Conmutador%20relax.png" width="300" height="800" /> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ca35f0db888216421256138553c0e32da9d7efe2/Electronica%20Basica/Imagenes/Conmutador%20tensionado.png" width="300" height="800" /> |
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
+
+Los relés tienen normalmente dos de estos conmutadores.
+
+En clase hicimos un circuito el cual hace que con una LDR cambie la dirección de un motor, este circuito funciona con un relé y un transistor. La base del transistor, hace un divisor de tensión entre la LDR y una resistencia fija, con eso, amplifica la señal al relé, que con cierta potencia hace funcionar el electroimán y cambia el conmutador haciendo que cambie de sentido el motor.
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/5870f02614e9b5c2c10e65b38d260570e0705a93/Electronica%20Basica/Imagenes/rele.PNG" width="500" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
+
 
 ## Símbolo eléctrico
 
@@ -510,10 +525,15 @@ Alejandro Reyes-Dominio Público
 
 
 ## Algunas aplicaciones de uso
+Los relés se pueden usar para controlar circuitos con voltajes mucho mayores como los de la red eléctrica de tu casa. Es el componente perfecto para controlar cuando quieres que funcione una máquina u otra.
 
 
 ## Variedades
-
+Los relés pueden venir con un interuptor en vez de un conmutador, o lo que viene siendo funcionalmente lo mismo, un conmutador el que no puedes usar un pin. Incluso con uno solo en vez de dos:
+- **SPST**: Tiene solo un interruptor
+- **SPDT**: Tiene un solo conmutador
+- **DPST**: Tiene dos interruptores
+- **DPDT**: Tiene dos conmutadores (Con los que hemos trabajado)
 
 
 
