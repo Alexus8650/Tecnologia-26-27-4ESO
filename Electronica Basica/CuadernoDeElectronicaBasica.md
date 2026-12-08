@@ -299,6 +299,7 @@ Existen muchas formas:
 
 
 ## ¿Para qué sirve?
+Sirven para almacenar energía eléctrica, esto hace que cuando deje de circular corriente por él, el condensador funcionará de batería durante un periodo breve. 
 
 
 ## Funcionamiento interno
