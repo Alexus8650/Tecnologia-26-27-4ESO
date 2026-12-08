@@ -229,6 +229,9 @@ Alejandro Reyes-Dominio Público
 ### NTC
 
 
+### PTC
+
+
 ## Algunas aplicaciones de uso
 
 
@@ -251,6 +254,10 @@ Se puden usar en:
 - Aires acondicionados
 - Neveras y congeladores
 - Calefacciones
+
+
+### PTC
+Se usan como sensores electrónicos y como sistema de protección del sobre calentamiento.
 
 
 ## Variedades
@@ -278,6 +285,14 @@ Los NTC pueden venir de muchas formas, entre ellas:
 - NTC de disco
 - NTC de sonda
 - NTC SMD
+
+
+### PTC
+Existen muchas formas:
+- PTC de disco
+- PTC cerámicos
+- PTC rearmables
+- PTC SMD
 
 
 # Condensadores
