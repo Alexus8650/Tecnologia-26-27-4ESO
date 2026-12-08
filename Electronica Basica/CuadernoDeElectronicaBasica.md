@@ -392,8 +392,7 @@ Los leds son un tipo de diodo, como he dicho antes, pero con la peculiaridad de 
 ## Funcionamiento interno
 Tiene un funcionamiento interno similar, la diferencia es que, en el led, se realiza y amplifica el efecto llamado electroluminiscencia. Este efecto surge cuando pasan los electrones de la corriente por la barrera del. diodo.
 
-Los leds tienen un límite de voltaje al que si traspasan se funden. Este valor cambia dependiendo del color que sea, yo hice una prueba con el rojo. Esta es la fórmula a seguir: 
-
+Los leds tienen un límite de voltaje al que si traspasan se funden. Este valor cambia dependiendo del color que sea. Yo hice una práctica con un diodo rojo para ver cual sería la fuente de alimentación más optima. Esta es la fórmula a seguir: V<sub>Fuente</sub> = V<sub>LED</sub> + (R * I)
 
 ## Símbolo eléctrico
 
