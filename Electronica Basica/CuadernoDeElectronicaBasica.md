@@ -23,6 +23,7 @@ Las resistencias tienen un cilindro de cerámica con una espiral de un semicondu
 Luis Manuel Méndez-Licencia no definida
 </p>
 
+Hicimos una práctica con él para ver lo que tardaba en descargarse con un diodo led rojo. El montaje nos permite darle corriente por los cables gris (negativo) y amarillo (positivo) y carga el condensador y el diodo se enciende. Después de unos segundo se le quita la corriente y se pone el cronómetro, el diodo empezará a bajar la intensidad hasta apagarse, se corta el cronómetro. Esto lo hice 6 veces para conseguir una media.
 
 ## Símbolo eléctrico
 El símbolo eléctrico en un circuito es el siguiente. Tenemos dos opciones, una es hacer un rectángulo en blanco con la letra "R" encima o hacer una serie de zig-zag en el cable.
