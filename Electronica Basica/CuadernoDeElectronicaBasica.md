@@ -443,7 +443,7 @@ El problema es que es necesario saber las patillas que tiene un transistor si so
 
 | Medición | Polímetro | Transistor |
 |-----|-----|-----|
-| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ddc2275d27dc440abf3c57b14f31d0128711d242/Electronica%20Basica/Imagenes/Med%20pol.jpg"/> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ddc2275d27dc440abf3c57b14f31d0128711d242/Electronica%20Basica/Imagenes/Trans%20pol.jpg"/> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ddc2275d27dc440abf3c57b14f31d0128711d242/Electronica%20Basica/Imagenes/Transistor%20marcado.jpg"/> |
+| <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ddc2275d27dc440abf3c57b14f31d0128711d242/Electronica%20Basica/Imagenes/Med%20pol.jpg" width="700" height="600" /> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ddc2275d27dc440abf3c57b14f31d0128711d242/Electronica%20Basica/Imagenes/Trans%20pol.jpg"/> | <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/ddc2275d27dc440abf3c57b14f31d0128711d242/Electronica%20Basica/Imagenes/Transistor%20marcado.jpg"/> |
 
 
 ## Símbolo eléctrico
