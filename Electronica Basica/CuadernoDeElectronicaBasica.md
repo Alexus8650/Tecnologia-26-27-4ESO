@@ -558,7 +558,7 @@ Alejandro Reyes-Dominio Público
 ## Símbolo eléctrico
 
 <p align="center">
-<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/713e25258dc37e46272740abffdf269d7431d5df/Electronica%20Basica/Imagenes/Trans.jpg" width="500" height="300" />
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/7109b9eeacbf674a4fa2ee0bcd627ee650ba2d31/Electronica%20Basica/Imagenes/Simbolo%20relay.PNG" width="500" height="300" />
 </p>
 <p align="center">
 Alejandro Reyes-Dominio Público
@@ -568,7 +568,7 @@ Alejandro Reyes-Dominio Público
 ## Imagen real
 
 <p align="center">
-<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/7109b9eeacbf674a4fa2ee0bcd627ee650ba2d31/Electronica%20Basica/Imagenes/Simbolo%20relay.PNG" width="500" height="300" />
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/18aadaf81d59b13130cd0d93433f7975dd81f46b/Electronica%20Basica/Imagenes/IMG_20261209_092441.jpg" width="500" height="300" />
 </p>
 <p align="center">
 Alejandro Reyes-Dominio Público
