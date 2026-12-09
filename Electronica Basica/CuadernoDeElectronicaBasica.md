@@ -226,11 +226,26 @@ Alejandro Reyes-Dominio Público
 
 ### LDR
 
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/30b7bc15008e1ea9e9fd95b37a1c2efdc080e083/Electronica%20Basica/Imagenes/IMG_20261209_092743.jpg" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
+
 
 ### NTC
 
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/30b7bc15008e1ea9e9fd95b37a1c2efdc080e083/Electronica%20Basica/Imagenes/IMG_20261209_092550.jpg" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
+
 
 ### PTC
+No tenemos el componente de PTC en clase, pero es súper similar al del NTC.
 
 
 ## Algunas aplicaciones de uso
@@ -328,6 +343,12 @@ Alejandro Reyes-Dominio Público
 
 ## Imagen real
 
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/30b7bc15008e1ea9e9fd95b37a1c2efdc080e083/Electronica%20Basica/Imagenes/IMG_20261209_093351.jpg" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 
 
 ## Algunas aplicaciones de uso
@@ -363,7 +384,15 @@ Los diodos están divididos en dos, una parte cargada negativamente y otra posit
 Alejandro Reyes-Dominio Público
 </p>
 
+
 ## Imagen real
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/30b7bc15008e1ea9e9fd95b37a1c2efdc080e083/Electronica%20Basica/Imagenes/IMG_20261209_093436.jpg" width="250" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 
 
 ## Algunas aplicaciones de uso
@@ -414,6 +443,13 @@ Alejandro Reyes-Dominio Público
 
 
 ## Imagen real
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/30b7bc15008e1ea9e9fd95b37a1c2efdc080e083/Electronica%20Basica/Imagenes/IMG_20261209_093106.jpg" width="500" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 
 
 ## Algunas aplicaciones de uso
@@ -530,6 +566,13 @@ Alejandro Reyes-Dominio Público
 
 
 ## Imagen real
+
+<p align="center">
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/30b7bc15008e1ea9e9fd95b37a1c2efdc080e083/Electronica%20Basica/Imagenes/IMG_20261209_092441.jpg" width="500" height="300" />
+</p>
+<p align="center">
+Alejandro Reyes-Dominio Público
+</p>
 
 
 ## Algunas aplicaciones de uso
