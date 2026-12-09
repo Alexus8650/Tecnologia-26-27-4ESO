@@ -568,7 +568,7 @@ Alejandro Reyes-Dominio Público
 ## Imagen real
 
 <p align="center">
-<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/30b7bc15008e1ea9e9fd95b37a1c2efdc080e083/Electronica%20Basica/Imagenes/IMG_20261209_092441.jpg" width="500" height="300" />
+<img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/7109b9eeacbf674a4fa2ee0bcd627ee650ba2d31/Electronica%20Basica/Imagenes/Simbolo%20relay.PNG" width="500" height="300" />
 </p>
 <p align="center">
 Alejandro Reyes-Dominio Público
