@@ -545,7 +545,7 @@ Alejandro Reyes-Dominio Público
 
 Los relés tienen normalmente dos de estos conmutadores.
 
-En clase hicimos un circuito el cual hace que con una LDR cambie la dirección de un motor, este circuito funciona con un relé y un transistor. La base del transistor, hace un divisor de tensión entre la LDR y una resistencia fija, con eso, amplifica la señal al relé, que con cierta potencia hace funcionar el electroimán y cambia el conmutador haciendo que cambie de sentido el motor.
+En clase hicimos un circuito el cual hace que con una LDR cambie la dirección de un motor, este circuito funciona con un relé y un transistor. El transistor bloquea el paso de corriente hasta que por la base le entra corriente. Esta base tiene delante una resistencia, que compite por corriente con otra que tiene en paralelo. La diferencia es que tenemos un LDR también en el circuito, y si le ponemos mucha resistencia hacemos que no pase la corriente suficiente como para llegar a la base y permitir la corriente por ahí. Sin embargo, si le bajamos la resistencia al LDR, dejará pasar algo de corriente a la base y hará que pase corriente por el electroimán cambiando los conmutadores del relé. Estos conmutadores tienen puestos el negativo y positivo en el motor de una manera y cuando se cambian están justo al revés para que gire al contrario.
 
 <p align="center">
 <img src="https://github.com/Alexus8650/Tecnologia-26-27-4ESO/blob/5870f02614e9b5c2c10e65b38d260570e0705a93/Electronica%20Basica/Imagenes/rele.PNG" width="800" height="400" />
